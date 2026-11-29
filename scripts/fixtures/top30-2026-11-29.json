@@ -1,0 +1,426 @@
+{
+  "date": "2026-11-29",
+  "rankingUrl": "https://tradecard.jp/pokeca/ranking/popular",
+  "rankingPeriod": "直近7日間（2026-11-29閲覧、厳密な集計境界不明）／トレカジャパン集計・スニダン単独か未確認／価格は同サイト掲載の参考最安値",
+  "cards": [
+    {
+      "name": "マクドナルドピカチュウ",
+      "number": "020/M-P",
+      "grade": "PSA10",
+      "weeklyTrades": 310,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガリザードンXex MA",
+      "number": "M2a 223/193",
+      "grade": "PSA10",
+      "weeklyTrades": 160,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガルカリオex MA",
+      "number": "M2a 228/193",
+      "grade": "PSA10",
+      "weeklyTrades": 131,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "25周年ピカチュウ",
+      "number": "S8a 001/028",
+      "grade": "PSA10",
+      "weeklyTrades": 128,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガカイリューex MA",
+      "number": "M2a 232/193",
+      "grade": "PSA10",
+      "weeklyTrades": 122,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウ P",
+      "number": "291/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 113,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウ プロモ",
+      "number": "SV-P 001/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 104,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガゲンガーex MA",
+      "number": "M2a 230/193",
+      "grade": "PSA10",
+      "weeklyTrades": 88,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウ プロモ",
+      "number": "120/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 87,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウ",
+      "number": "242/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 83,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "なみのりピカチュウVMAX RRR",
+      "number": "S8a 022/028",
+      "grade": "PSA10",
+      "weeklyTrades": 81,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガサーナイトex MA",
+      "number": "M2a 226/193",
+      "grade": "PSA10",
+      "weeklyTrades": 80,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "Pokémonピカチュウ",
+      "number": "S10b 028/071",
+      "grade": "PSA10",
+      "weeklyTrades": 69,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウex SAR",
+      "number": "M2a 234/193",
+      "grade": "PSA10",
+      "weeklyTrades": 60,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "トウホクのピカチュウ P",
+      "number": "260/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 58,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "コダック AR",
+      "number": "M2a 199/193",
+      "grade": "PSA10",
+      "weeklyTrades": 57,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガリザードンXex SAR",
+      "number": "M2 110/080",
+      "grade": "PSA10",
+      "weeklyTrades": 55,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ヒロシマのピカチュウ P",
+      "number": "261/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 53,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "フクオカのピカチュウ P",
+      "number": "289/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 53,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウex コロちゃお",
+      "number": "MP1 006/23",
+      "grade": "PSA10",
+      "weeklyTrades": 52,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガディアンシーex MA",
+      "number": "M2a 227/193",
+      "grade": "PSA10",
+      "weeklyTrades": 49,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガレックウザex SAR",
+      "number": "M6 110/076",
+      "grade": "PSA10",
+      "weeklyTrades": 49,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr"
+      ]
+    },
+    {
+      "name": "お誕生日ピカチュウ",
+      "number": "S8a-P 007/025",
+      "grade": "PSA10",
+      "weeklyTrades": 48,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "インフルエンサーの紹介",
+      "number": "MP1 019/23",
+      "grade": "PSA10",
+      "weeklyTrades": 48,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "メガシビルドンex MA",
+      "number": "M2a 225/193",
+      "grade": "PSA10",
+      "weeklyTrades": 48,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "Nのゼクロム AR",
+      "number": "M2a 210/193",
+      "grade": "PSA10",
+      "weeklyTrades": 47,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ミュウex SSR",
+      "number": "SV4a 327/190",
+      "grade": "PSA10",
+      "weeklyTrades": 46,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウ P",
+      "number": "197/SV-P",
+      "grade": "PSA10",
+      "weeklyTrades": 46,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピカチュウ C",
+      "number": "S12 024/098",
+      "grade": "PSA10",
+      "weeklyTrades": 45,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    },
+    {
+      "name": "ピッピ AR",
+      "number": "M3 086/080",
+      "grade": "PSA10",
+      "weeklyTrades": 45,
+      "raw": null,
+      "snkr": null,
+      "mercari": null,
+      "psa10Sold": null,
+      "referenceSlots": [
+        "snkr",
+        "mercari"
+      ]
+    }
+  ]
+}
