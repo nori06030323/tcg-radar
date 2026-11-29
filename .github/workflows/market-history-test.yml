@@ -1,0 +1,20 @@
+name: Market history validation
+on:
+  workflow_dispatch:
+  push:
+    branches: [market-history-safe]
+    paths:
+      - 'scripts/market_history.py'
+      - 'scripts/test_market_history.py'
+      - '.github/workflows/market-history-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s scripts -p test_market_history.py -v
