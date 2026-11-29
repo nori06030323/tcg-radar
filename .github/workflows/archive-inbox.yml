@@ -1,0 +1,27 @@
+name: Archive inbox test
+on:
+  push:
+    branches: [market-history-safe]
+    paths: ['scripts/inbox/*.json', '.github/workflows/archive-inbox.yml']
+permissions:
+  contents: read
+jobs:
+  archive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m unittest discover -s scripts -p 'test_*.py' -v
+          mkdir -p /tmp/radar
+          python scripts/market_archive.py scripts/fixtures/top30-2026-11-29.json /tmp/radar/history.json --write
+          for f in scripts/inbox/*.json; do
+            [ -f "$f" ] || continue
+            python scripts/market_archive.py "$f" /tmp/radar/history.json --write
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: test-price-history
+          path: /tmp/radar/history.json
